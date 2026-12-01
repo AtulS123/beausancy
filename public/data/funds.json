@@ -5,8 +5,8 @@
     "amc": "PPFAS",
     "category": "Flexi Cap",
     "scheme_url": "https://groww.in/mutual-funds/parag-parikh-long-term-value-fund-direct-growth",
-    "aum_cr": 145070.5,
-    "expense_ratio": 0.69,
+    "aum_cr": 146784.53,
+    "expense_ratio": 0.68,
     "manager": {
       "name": "Mansi Kariya",
       "tenure_years": 2.9,
@@ -22,19 +22,19 @@
       },
       {
         "name": "Raunak Onkar",
-        "tenure_years": 13.5,
+        "tenure_years": 13.6,
         "funds_managed": 6,
         "changed_last_12mo": false
       },
       {
         "name": "Tejas Soman",
-        "tenure_years": 1.2,
+        "tenure_years": 1.3,
         "funds_managed": 7,
         "changed_last_12mo": false
       },
       {
         "name": "Aishwarya Dhar",
-        "tenure_years": 1.2,
+        "tenure_years": 1.3,
         "funds_managed": 5,
         "changed_last_12mo": false
       },
@@ -52,7 +52,7 @@
       },
       {
         "name": "Rajeev Thakkar",
-        "tenure_years": 13.5,
+        "tenure_years": 13.6,
         "funds_managed": 6,
         "changed_last_12mo": false
       }
@@ -91,9 +91,9 @@
       "5y": 13.0
     },
     "category_avg_returns": {
-      "1y": 6.1,
+      "1y": 6.2,
       "3y": 15.1,
-      "5y": 14.4
+      "5y": 14.5
     },
     "rolling_consistency_3y_pct": 69,
     "max_drawdown_5y_pct": -17.6,
@@ -143,19 +143,19 @@
     "amc": "HDFC",
     "category": "Flexi Cap",
     "scheme_url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
-    "aum_cr": 108546.98,
-    "expense_ratio": 0.75,
+    "aum_cr": 110441.27,
+    "expense_ratio": 0.74,
     "manager": {
       "name": "Dhruv Muchhal",
       "tenure_years": 3.4,
-      "funds_managed": 42,
+      "funds_managed": 41,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Dhruv Muchhal",
         "tenure_years": 3.4,
-        "funds_managed": 42,
+        "funds_managed": 41,
         "changed_last_12mo": false
       },
       {
@@ -199,9 +199,9 @@
       "5y": 19.2
     },
     "category_avg_returns": {
-      "1y": 6.1,
+      "1y": 6.2,
       "3y": 15.1,
-      "5y": 14.4
+      "5y": 14.5
     },
     "rolling_consistency_3y_pct": 60,
     "max_drawdown_5y_pct": -13.3,
@@ -251,8 +251,8 @@
     "amc": "Mirae Asset",
     "category": "Large Cap",
     "scheme_url": "https://groww.in/mutual-funds/mirae-asset-large-cap-fund-direct-growth",
-    "aum_cr": 35593.76,
-    "expense_ratio": 0.76,
+    "aum_cr": 35551.02,
+    "expense_ratio": 0.75,
     "manager": {
       "name": "Gaurav Misra",
       "tenure_years": 7.8,
@@ -353,30 +353,30 @@
     "amc": "Nippon India",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/nippon-india-small-cap-fund-direct-growth",
-    "aum_cr": 80905.55,
-    "expense_ratio": 0.69,
+    "aum_cr": 76902.83,
+    "expense_ratio": 0.68,
     "manager": {
       "name": "Samir Rachh",
-      "tenure_years": 9.8,
+      "tenure_years": 9.9,
       "funds_managed": 1,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Samir Rachh",
-        "tenure_years": 9.8,
+        "tenure_years": 9.9,
         "funds_managed": 1,
         "changed_last_12mo": false
       },
       {
         "name": "Amber Singhania",
-        "tenure_years": 0.6,
+        "tenure_years": 0.7,
         "funds_managed": 44,
         "changed_last_12mo": false
       },
       {
         "name": "Kinjal Desai",
-        "tenure_years": 0.6,
+        "tenure_years": 0.7,
         "funds_managed": 47,
         "changed_last_12mo": false
       }
@@ -467,55 +467,55 @@
     "amc": "Quant",
     "category": "Small Cap",
     "scheme_url": "https://www.quantmutual.com/funds/quant-small-cap-fund-direct-growth",
-    "aum_cr": 35572.02,
-    "expense_ratio": 0.99,
+    "aum_cr": 33809.27,
+    "expense_ratio": 0.94,
     "manager": {
       "name": "Varun Pattani",
-      "tenure_years": 1.7,
+      "tenure_years": 1.8,
       "funds_managed": 26,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Varun Pattani",
-        "tenure_years": 1.7,
+        "tenure_years": 1.8,
         "funds_managed": 26,
         "changed_last_12mo": false
       },
       {
         "name": "Ayusha Kumbhat",
-        "tenure_years": 1.7,
+        "tenure_years": 1.8,
         "funds_managed": 25,
         "changed_last_12mo": false
       },
       {
         "name": "Sameer Kate",
         "tenure_years": 1.7,
-        "funds_managed": 35,
+        "funds_managed": 37,
         "changed_last_12mo": false
       },
       {
         "name": "Sanjeev Sharma",
-        "tenure_years": 7.1,
-        "funds_managed": 38,
+        "tenure_years": 7.2,
+        "funds_managed": 40,
         "changed_last_12mo": false
       },
       {
         "name": "Sandeep Tandon",
-        "tenure_years": 1.7,
+        "tenure_years": 1.8,
         "funds_managed": 29,
         "changed_last_12mo": false
       },
       {
         "name": "Ankit A Pande",
-        "tenure_years": 6.5,
+        "tenure_years": 6.6,
         "funds_managed": 30,
         "changed_last_12mo": false
       },
       {
         "name": "Yug Tibrewal",
         "tenure_years": 1.7,
-        "funds_managed": 28,
+        "funds_managed": 30,
         "changed_last_12mo": false
       }
     ],
@@ -605,18 +605,18 @@
     "amc": "SBI",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/sbi-small-midcap-fund-direct-growth",
-    "aum_cr": 41059.17,
+    "aum_cr": 39202.76,
     "expense_ratio": 0.81,
     "manager": {
       "name": "Pradeep Kesavan",
-      "tenure_years": 2.9,
+      "tenure_years": 3.0,
       "funds_managed": 46,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Pradeep Kesavan",
-        "tenure_years": 2.9,
+        "tenure_years": 3.0,
         "funds_managed": 46,
         "changed_last_12mo": false
       },
@@ -713,43 +713,43 @@
     "amc": "Motilal Oswal",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/motilal-oswal-most-focused-midcap-30-fund-direct-growth",
-    "aum_cr": 40207.5,
-    "expense_ratio": 0.93,
+    "aum_cr": 39628.56,
+    "expense_ratio": 0.9,
     "manager": {
       "name": "Ankit Agarwal",
-      "tenure_years": 0.8,
-      "funds_managed": 12,
+      "tenure_years": 0.9,
+      "funds_managed": 13,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Ankit Agarwal",
-        "tenure_years": 0.8,
-        "funds_managed": 12,
+        "tenure_years": 0.9,
+        "funds_managed": 13,
         "changed_last_12mo": false
       },
       {
         "name": "Swapnil P Mayekar",
         "tenure_years": 1.0,
-        "funds_managed": 52,
+        "funds_managed": 51,
         "changed_last_12mo": false
       },
       {
         "name": "Ajay Khandelwal",
-        "tenure_years": 2.1,
+        "tenure_years": 2.2,
         "funds_managed": 15,
         "changed_last_12mo": false
       },
       {
         "name": "Varun Sharma",
-        "tenure_years": 0.8,
+        "tenure_years": 0.9,
         "funds_managed": 15,
         "changed_last_12mo": false
       },
       {
         "name": "Rakesh Shetty",
-        "tenure_years": 3.9,
-        "funds_managed": 59,
+        "tenure_years": 4.0,
+        "funds_managed": 58,
         "changed_last_12mo": false
       }
     ],
@@ -839,18 +839,18 @@
     "amc": "ICICI Prudential",
     "category": "Hybrid",
     "scheme_url": "https://groww.in/mutual-funds/icici-prudential-balanced-advantage-fund-direct-growth",
-    "aum_cr": 71913.46,
-    "expense_ratio": 1.03,
+    "aum_cr": 71892.46,
+    "expense_ratio": 1.01,
     "manager": {
       "name": "Sharmila D'Silva",
-      "tenure_years": 4.3,
+      "tenure_years": 4.4,
       "funds_managed": 50,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Sharmila D'Silva",
-        "tenure_years": 4.3,
+        "tenure_years": 4.4,
         "funds_managed": 50,
         "changed_last_12mo": false
       },
@@ -862,19 +862,19 @@
       },
       {
         "name": "Akhil Kakkar",
-        "tenure_years": 2.8,
+        "tenure_years": 2.9,
         "funds_managed": 10,
         "changed_last_12mo": false
       },
       {
         "name": "Sri Sharma",
-        "tenure_years": 5.5,
+        "tenure_years": 5.6,
         "funds_managed": 5,
         "changed_last_12mo": false
       },
       {
         "name": "Manish Banthia",
-        "tenure_years": 13.8,
+        "tenure_years": 13.9,
         "funds_managed": 33,
         "changed_last_12mo": false
       }
@@ -965,31 +965,31 @@
     "amc": "UTI",
     "category": "Index",
     "scheme_url": "https://groww.in/mutual-funds/uti-nifty-fund-direct-growth",
-    "aum_cr": 28063.55,
+    "aum_cr": 28984.58,
     "expense_ratio": 0.25,
     "manager": {
       "name": "Sharwan Kumar Goyal",
-      "tenure_years": 8.3,
+      "tenure_years": 8.4,
       "funds_managed": 24,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Sharwan Kumar Goyal",
-        "tenure_years": 8.3,
+        "tenure_years": 8.4,
         "funds_managed": 24,
         "changed_last_12mo": false
       },
       {
         "name": "Ayush Jain",
-        "tenure_years": 4.5,
+        "tenure_years": 4.6,
         "funds_managed": 21,
         "changed_last_12mo": false
       },
       {
         "name": "Lokesh Kulthia",
-        "tenure_years": 0.4,
-        "funds_managed": 22,
+        "tenure_years": 0.5,
+        "funds_managed": 23,
         "changed_last_12mo": false
       }
     ],
@@ -1079,8 +1079,8 @@
     "amc": "Mirae Asset",
     "category": "ELSS",
     "scheme_url": "https://groww.in/mutual-funds/mirae-asset-elss-tax-saver-fund-direct-growth",
-    "aum_cr": 24624.65,
-    "expense_ratio": 1.02,
+    "aum_cr": 24268.09,
+    "expense_ratio": 1.01,
     "manager": {
       "name": "Neelesh Surana",
       "tenure_years": 11.0,
@@ -1181,25 +1181,31 @@
     "amc": "Axis",
     "category": "ELSS",
     "scheme_url": "https://groww.in/mutual-funds/axis-long-term-equity-fund-direct-growth",
-    "aum_cr": 30269.11,
-    "expense_ratio": 1.05,
+    "aum_cr": 30449.56,
+    "expense_ratio": 1.02,
     "manager": {
       "name": "Ashish Naik",
-      "tenure_years": 3.2,
+      "tenure_years": 3.3,
       "funds_managed": 4,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Ashish Naik",
-        "tenure_years": 3.2,
+        "tenure_years": 3.3,
         "funds_managed": 4,
         "changed_last_12mo": false
       },
       {
         "name": "Shreyash Devalkar",
-        "tenure_years": 3.2,
-        "funds_managed": 6,
+        "tenure_years": 3.3,
+        "funds_managed": 7,
+        "changed_last_12mo": false
+      },
+      {
+        "name": "Pratik Tibrewal",
+        "tenure_years": 0.3,
+        "funds_managed": 26,
         "changed_last_12mo": false
       }
     ],
@@ -1289,42 +1295,42 @@
     "amc": "WhiteOak",
     "category": "Flexi Cap",
     "scheme_url": "https://groww.in/mutual-funds/whiteoak-capital-flexi-cap-fund-direct-growth",
-    "aum_cr": 9898.05,
-    "expense_ratio": 0.84,
+    "aum_cr": 9500.19,
+    "expense_ratio": 0.83,
     "manager": {
       "name": "Ramesh Mantri",
-      "tenure_years": 4.3,
+      "tenure_years": 4.4,
       "funds_managed": 20,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Ramesh Mantri",
-        "tenure_years": 4.3,
+        "tenure_years": 4.4,
         "funds_managed": 20,
         "changed_last_12mo": false
       },
       {
         "name": "Piyush Baranwal",
-        "tenure_years": 4.3,
+        "tenure_years": 4.4,
         "funds_managed": 22,
         "changed_last_12mo": false
       },
       {
         "name": "Trupti Agrawal",
-        "tenure_years": 4.2,
+        "tenure_years": 4.3,
         "funds_managed": 19,
         "changed_last_12mo": false
       },
       {
         "name": "Dheeresh Pathak",
-        "tenure_years": 2.6,
+        "tenure_years": 2.7,
         "funds_managed": 19,
         "changed_last_12mo": false
       },
       {
         "name": "Ashish Agrawal",
-        "tenure_years": 1.8,
+        "tenure_years": 1.9,
         "funds_managed": 21,
         "changed_last_12mo": false
       }
@@ -1363,9 +1369,9 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 6.1,
+      "1y": 6.2,
       "3y": 15.1,
-      "5y": 14.4
+      "5y": 14.5
     },
     "rolling_consistency_3y_pct": 89,
     "max_drawdown_5y_pct": -15.6,
@@ -1415,24 +1421,24 @@
     "amc": "Invesco",
     "category": "Flexi Cap",
     "scheme_url": "https://groww.in/mutual-funds/invesco-india-contra-fund-direct-growth",
-    "aum_cr": 19248.29,
-    "expense_ratio": 0.76,
+    "aum_cr": 19227.9,
+    "expense_ratio": 0.73,
     "manager": {
       "name": "Taher Badshah",
-      "tenure_years": 9.8,
+      "tenure_years": 9.9,
       "funds_managed": 7,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Taher Badshah",
-        "tenure_years": 9.8,
+        "tenure_years": 9.9,
         "funds_managed": 7,
         "changed_last_12mo": false
       },
       {
         "name": "Deepak Gupta",
-        "tenure_years": 0.1,
+        "tenure_years": 0.2,
         "funds_managed": 10,
         "changed_last_12mo": false
       }
@@ -1471,9 +1477,9 @@
       "5y": 15.1
     },
     "category_avg_returns": {
-      "1y": 6.1,
+      "1y": 6.2,
       "3y": 15.1,
-      "5y": 14.4
+      "5y": 14.5
     },
     "rolling_consistency_3y_pct": 81,
     "max_drawdown_5y_pct": -18.6,
@@ -1523,24 +1529,24 @@
     "amc": "Sundaram",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/sundaram-select-midcap-direct-growth",
-    "aum_cr": 13854.06,
-    "expense_ratio": 1.06,
+    "aum_cr": 13453.0,
+    "expense_ratio": 1.05,
     "manager": {
       "name": "Shalav Saket",
-      "tenure_years": 0.9,
-      "funds_managed": 13,
+      "tenure_years": 1.0,
+      "funds_managed": 19,
       "changed_last_12mo": true
     },
     "managers": [
       {
         "name": "Shalav Saket",
-        "tenure_years": 0.9,
-        "funds_managed": 13,
+        "tenure_years": 1.0,
+        "funds_managed": 19,
         "changed_last_12mo": true
       },
       {
         "name": "Bharath S",
-        "tenure_years": 5.7,
+        "tenure_years": 5.8,
         "funds_managed": 9,
         "changed_last_12mo": false
       }
@@ -1631,18 +1637,18 @@
     "amc": "DSP",
     "category": "Flexi Cap",
     "scheme_url": "https://groww.in/mutual-funds/dsp-value-fund-direct-growth",
-    "aum_cr": 2224.54,
-    "expense_ratio": 1.5,
+    "aum_cr": 2314.11,
+    "expense_ratio": 1.44,
     "manager": {
       "name": "Kaivalya Nadkarni",
-      "tenure_years": 2.1,
+      "tenure_years": 2.2,
       "funds_managed": 11,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Kaivalya Nadkarni",
-        "tenure_years": 2.1,
+        "tenure_years": 2.2,
         "funds_managed": 11,
         "changed_last_12mo": false
       },
@@ -1680,16 +1686,16 @@
       ]
     },
     "inception_date": "2020-12-11",
-    "nav": 25.82,
+    "nav": 26.2,
     "returns": {
-      "1y": 9.3,
-      "3y": 16.6,
-      "5y": 14.5
+      "1y": 10.9,
+      "3y": 16.5,
+      "5y": 14.8
     },
     "category_avg_returns": {
-      "1y": 6.1,
+      "1y": 6.2,
       "3y": 15.1,
-      "5y": 14.4
+      "5y": 14.5
     },
     "rolling_consistency_3y_pct": 100,
     "max_drawdown_5y_pct": -16.5,
@@ -1730,7 +1736,7 @@
       24.92,
       23.81,
       23.77,
-      25.82
+      26.2
     ]
   },
   {
@@ -1739,24 +1745,24 @@
     "amc": "Edelweiss",
     "category": "Large Cap",
     "scheme_url": "https://groww.in/mutual-funds/edelweiss-large-cap-fund-direct-growth",
-    "aum_cr": 1365.79,
-    "expense_ratio": 0.99,
+    "aum_cr": 1391.74,
+    "expense_ratio": 0.93,
     "manager": {
       "name": "Bharat Lahoti",
-      "tenure_years": 9.5,
+      "tenure_years": 9.6,
       "funds_managed": 28,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Bharat Lahoti",
-        "tenure_years": 9.5,
+        "tenure_years": 9.6,
         "funds_managed": 28,
         "changed_last_12mo": false
       },
       {
         "name": "Bhavesh Jain",
-        "tenure_years": 5.1,
+        "tenure_years": 5.2,
         "funds_managed": 32,
         "changed_last_12mo": false
       }
@@ -1847,24 +1853,24 @@
     "amc": "Tata",
     "category": "Others",
     "scheme_url": "https://groww.in/mutual-funds/tata-digital-india-fund-direct-growth",
-    "aum_cr": 9276.28,
-    "expense_ratio": 0.67,
+    "aum_cr": 9985.39,
+    "expense_ratio": 0.7,
     "manager": {
       "name": "Hasmukh Vishariya",
-      "tenure_years": 1.7,
+      "tenure_years": 1.8,
       "funds_managed": 10,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Hasmukh Vishariya",
-        "tenure_years": 1.7,
+        "tenure_years": 1.8,
         "funds_managed": 10,
         "changed_last_12mo": false
       },
       {
         "name": "Meeta Shetty",
-        "tenure_years": 8.0,
+        "tenure_years": 8.1,
         "funds_managed": 3,
         "changed_last_12mo": false
       }
@@ -1956,7 +1962,7 @@
     "category": "Hybrid",
     "scheme_url": "https://groww.in/mutual-funds/hdfc-balanced-fund-direct-growth",
     "aum_cr": 20080.76,
-    "expense_ratio": 0.87,
+    "expense_ratio": 0.84,
     "manager": {
       "name": "Chirag Setalvad",
       "tenure_years": 0.3,
@@ -2057,25 +2063,25 @@
     "amc": "HDFC",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/hdfc-mid-cap-opportunities-fund-direct-growth",
-    "aum_cr": 101856.06,
-    "expense_ratio": 0.74,
+    "aum_cr": 100687.07,
+    "expense_ratio": 0.73,
     "manager": {
       "name": "Chirag Setalvad",
-      "tenure_years": 13.8,
+      "tenure_years": 13.9,
       "funds_managed": 6,
       "changed_last_12mo": true
     },
     "managers": [
       {
         "name": "Chirag Setalvad",
-        "tenure_years": 13.8,
+        "tenure_years": 13.9,
         "funds_managed": 6,
         "changed_last_12mo": true
       },
       {
         "name": "Dhruv Muchhal",
         "tenure_years": 3.4,
-        "funds_managed": 42,
+        "funds_managed": 41,
         "changed_last_12mo": false
       }
     ],
@@ -2165,8 +2171,8 @@
     "amc": "PGIM India",
     "category": "Flexi Cap",
     "scheme_url": "https://groww.in/mutual-funds/pgim-india-flexi-cap-fund-direct-growth",
-    "aum_cr": 5595.47,
-    "expense_ratio": 0.84,
+    "aum_cr": 5518.15,
+    "expense_ratio": 0.81,
     "manager": {
       "name": "Anandha Padmanabhan Anjeneyan",
       "tenure_years": 5.8,
@@ -2182,19 +2188,19 @@
       },
       {
         "name": "Vinay Paharia",
-        "tenure_years": 3.6,
+        "tenure_years": 3.7,
         "funds_managed": 10,
         "changed_last_12mo": false
       },
       {
         "name": "Puneet Pal",
-        "tenure_years": 3.6,
+        "tenure_years": 3.7,
         "funds_managed": 20,
         "changed_last_12mo": false
       },
       {
         "name": "Vivek Sharma",
-        "tenure_years": 2.5,
+        "tenure_years": 2.6,
         "funds_managed": 14,
         "changed_last_12mo": false
       }
@@ -2233,9 +2239,9 @@
       "5y": 10.4
     },
     "category_avg_returns": {
-      "1y": 6.1,
+      "1y": 6.2,
       "3y": 15.1,
-      "5y": 14.4
+      "5y": 14.5
     },
     "rolling_consistency_3y_pct": 39,
     "max_drawdown_5y_pct": -22.6,
@@ -2285,24 +2291,24 @@
     "amc": "Abakkus",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/abakkus-small-cap-fund-direct-growth",
-    "aum_cr": 3248.33,
-    "expense_ratio": 1.14,
+    "aum_cr": 3350.53,
+    "expense_ratio": 1.11,
     "manager": {
       "name": "Abhishek Krishnaswami Srinivas",
-      "tenure_years": 0.6,
+      "tenure_years": 0.7,
       "funds_managed": 4,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Abhishek Krishnaswami Srinivas",
-        "tenure_years": 0.6,
+        "tenure_years": 0.7,
         "funds_managed": 4,
         "changed_last_12mo": false
       },
       {
         "name": "Sanjay Doshi",
-        "tenure_years": 0.7,
+        "tenure_years": 0.8,
         "funds_managed": 3,
         "changed_last_12mo": false
       }
@@ -2366,24 +2372,24 @@
     "amc": "ABSL",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/birla-sun-life-small-midcap-fund-direct-growth",
-    "aum_cr": 6119.62,
-    "expense_ratio": 1.07,
+    "aum_cr": 5870.09,
+    "expense_ratio": 1.06,
     "manager": {
       "name": "Abhinav Khandelwal",
-      "tenure_years": 2.0,
+      "tenure_years": 2.1,
       "funds_managed": 2,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Abhinav Khandelwal",
-        "tenure_years": 2.0,
+        "tenure_years": 2.1,
         "funds_managed": 2,
         "changed_last_12mo": false
       },
       {
         "name": "Dhaval Joshi",
-        "tenure_years": 3.9,
+        "tenure_years": 4.0,
         "funds_managed": 6,
         "changed_last_12mo": false
       }
@@ -2474,30 +2480,42 @@
     "amc": "Axis",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/axis-small-cap-fund-direct-growth",
-    "aum_cr": 30677.53,
-    "expense_ratio": 0.7,
+    "aum_cr": 29231.15,
+    "expense_ratio": 0.69,
     "manager": {
       "name": "Mayank Hyanki",
-      "tenure_years": 3.2,
+      "tenure_years": 3.3,
       "funds_managed": 4,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Mayank Hyanki",
-        "tenure_years": 3.2,
+        "tenure_years": 3.3,
         "funds_managed": 4,
         "changed_last_12mo": false
       },
       {
         "name": "Tejas Sheth",
-        "tenure_years": 2.5,
+        "tenure_years": 2.6,
         "funds_managed": 1,
         "changed_last_12mo": false
       },
       {
         "name": "Krishnaa Narayan",
-        "tenure_years": 2.7,
+        "tenure_years": 2.8,
+        "funds_managed": 26,
+        "changed_last_12mo": false
+      },
+      {
+        "name": "Shreyash Devalkar",
+        "tenure_years": 0.1,
+        "funds_managed": 7,
+        "changed_last_12mo": false
+      },
+      {
+        "name": "Pratik Tibrewal",
+        "tenure_years": 0.3,
         "funds_managed": 26,
         "changed_last_12mo": false
       }
@@ -2588,31 +2606,31 @@
     "amc": "Bajaj Finserv",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/bajaj-finserv-small-cap-fund-direct-growth",
-    "aum_cr": 2762.15,
-    "expense_ratio": 0.98,
+    "aum_cr": 2735.42,
+    "expense_ratio": 1.01,
     "manager": {
       "name": "Siddharth Chaudhary",
-      "tenure_years": 1.3,
-      "funds_managed": 19,
+      "tenure_years": 1.4,
+      "funds_managed": 20,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Siddharth Chaudhary",
-        "tenure_years": 1.3,
-        "funds_managed": 19,
+        "tenure_years": 1.4,
+        "funds_managed": 20,
         "changed_last_12mo": false
       },
       {
         "name": "Nimesh Chandan",
-        "tenure_years": 1.3,
+        "tenure_years": 1.4,
         "funds_managed": 13,
         "changed_last_12mo": false
       },
       {
         "name": "Sorbh Gupta",
-        "tenure_years": 1.3,
-        "funds_managed": 9,
+        "tenure_years": 1.4,
+        "funds_managed": 10,
         "changed_last_12mo": false
       }
     ],
@@ -2683,8 +2701,8 @@
     "amc": "Bandhan",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/bandhan-small-cap-fund-direct-growth",
-    "aum_cr": 35855.6,
-    "expense_ratio": 0.65,
+    "aum_cr": 35203.84,
+    "expense_ratio": 0.63,
     "manager": {
       "name": "Manish Gunwani",
       "tenure_years": 3.8,
@@ -2700,19 +2718,19 @@
       },
       {
         "name": "Ritika Behera",
-        "tenure_years": 3.1,
+        "tenure_years": 3.2,
         "funds_managed": 24,
         "changed_last_12mo": false
       },
       {
         "name": "Gaurav Satra",
-        "tenure_years": 2.4,
+        "tenure_years": 2.5,
         "funds_managed": 24,
         "changed_last_12mo": false
       },
       {
         "name": "Kirthi Jain",
-        "tenure_years": 3.4,
+        "tenure_years": 3.5,
         "funds_managed": 2,
         "changed_last_12mo": false
       }
@@ -2803,24 +2821,24 @@
     "amc": "Bank of India",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/bank-of-india-small-cap-fund-direct-growth",
-    "aum_cr": 3670.75,
-    "expense_ratio": 0.84,
+    "aum_cr": 3685.24,
+    "expense_ratio": 0.82,
     "manager": {
       "name": "Nav Bhardwaj",
-      "tenure_years": 1.3,
+      "tenure_years": 1.4,
       "funds_managed": 2,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Nav Bhardwaj",
-        "tenure_years": 1.3,
+        "tenure_years": 1.4,
         "funds_managed": 2,
         "changed_last_12mo": false
       },
       {
         "name": "Alok Singh",
-        "tenure_years": 2.1,
+        "tenure_years": 2.2,
         "funds_managed": 10,
         "changed_last_12mo": false
       }
@@ -2911,24 +2929,24 @@
     "amc": "Baroda BNP Paribas",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/baroda-bnp-paribas-small-cap-fund-direct-growth",
-    "aum_cr": 1277.21,
+    "aum_cr": 1210.98,
     "expense_ratio": 1.21,
     "manager": {
       "name": "Himanshu Singh",
-      "tenure_years": 2.0,
+      "tenure_years": 2.1,
       "funds_managed": 5,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Himanshu Singh",
-        "tenure_years": 2.0,
+        "tenure_years": 2.1,
         "funds_managed": 5,
         "changed_last_12mo": false
       },
       {
         "name": "Paresh Jain",
-        "tenure_years": 0.3,
+        "tenure_years": 0.4,
         "funds_managed": 4,
         "changed_last_12mo": false
       }
@@ -3019,24 +3037,24 @@
     "amc": "Canara Robeco",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/canara-robeco-small-cap-fund-direct-growth",
-    "aum_cr": 13972.44,
+    "aum_cr": 13129.43,
     "expense_ratio": 0.74,
     "manager": {
       "name": "Shridatta Bhandwaldar",
-      "tenure_years": 7.1,
+      "tenure_years": 7.2,
       "funds_managed": 11,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Shridatta Bhandwaldar",
-        "tenure_years": 7.1,
+        "tenure_years": 7.2,
         "funds_managed": 11,
         "changed_last_12mo": false
       },
       {
         "name": "Pranav Gokhale",
-        "tenure_years": 3.0,
+        "tenure_years": 3.1,
         "funds_managed": 5,
         "changed_last_12mo": false
       }
@@ -3127,18 +3145,18 @@
     "amc": "DSP",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/dsp-blackrock-micro-cap-fund-direct-growth",
-    "aum_cr": 21467.11,
-    "expense_ratio": 0.84,
+    "aum_cr": 20252.32,
+    "expense_ratio": 0.83,
     "manager": {
       "name": "Vinit Sambre",
-      "tenure_years": 13.8,
+      "tenure_years": 13.9,
       "funds_managed": 3,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Vinit Sambre",
-        "tenure_years": 13.8,
+        "tenure_years": 13.9,
         "funds_managed": 3,
         "changed_last_12mo": false
       }
@@ -3229,8 +3247,8 @@
     "amc": "Edelweiss",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/edelweiss-small-cap-fund-direct-growth",
-    "aum_cr": 7000.02,
-    "expense_ratio": 0.64,
+    "aum_cr": 6696.11,
+    "expense_ratio": 0.63,
     "manager": {
       "name": "Raj Koradia",
       "tenure_years": 2.3,
@@ -3254,6 +3272,12 @@
         "name": "Dhruv Bhatia",
         "tenure_years": 2.1,
         "funds_managed": 4,
+        "changed_last_12mo": false
+      },
+      {
+        "name": "Sahil Shah",
+        "tenure_years": 0.1,
+        "funds_managed": 2,
         "changed_last_12mo": false
       }
     ],
@@ -3343,24 +3367,24 @@
     "amc": "Franklin",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/franklin-india-small-cap-fund-direct-growth",
-    "aum_cr": 14256.56,
+    "aum_cr": 13304.58,
     "expense_ratio": 1.06,
     "manager": {
       "name": "Sandeep Manam",
-      "tenure_years": 5.0,
+      "tenure_years": 5.1,
       "funds_managed": 22,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Sandeep Manam",
-        "tenure_years": 5.0,
+        "tenure_years": 5.1,
         "funds_managed": 22,
         "changed_last_12mo": false
       },
       {
         "name": "R Janakiraman",
-        "tenure_years": 13.8,
+        "tenure_years": 13.9,
         "funds_managed": 9,
         "changed_last_12mo": false
       },
@@ -3457,36 +3481,36 @@
     "amc": "Groww",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/groww-small-cap-fund-direct-growth",
-    "aum_cr": 965.96,
-    "expense_ratio": 1.05,
+    "aum_cr": 1020.11,
+    "expense_ratio": 1.01,
     "manager": {
       "name": "Anupam Tiwari",
-      "tenure_years": 0.8,
+      "tenure_years": 0.9,
       "funds_managed": 5,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Anupam Tiwari",
-        "tenure_years": 0.8,
+        "tenure_years": 0.9,
         "funds_managed": 5,
         "changed_last_12mo": false
       },
       {
         "name": "Saptarshee Chatterjee",
-        "tenure_years": 0.4,
+        "tenure_years": 0.5,
         "funds_managed": 5,
         "changed_last_12mo": false
       },
       {
         "name": "Nikhil Satam",
-        "tenure_years": 0.3,
+        "tenure_years": 0.4,
         "funds_managed": 27,
         "changed_last_12mo": false
       },
       {
         "name": "Hitesh Das",
-        "tenure_years": 0.1,
+        "tenure_years": 0.2,
         "funds_managed": 5,
         "changed_last_12mo": false
       }
@@ -3551,25 +3575,25 @@
     "amc": "HDFC",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
-    "aum_cr": 40800.81,
-    "expense_ratio": 0.8,
+    "aum_cr": 38960.36,
+    "expense_ratio": 0.79,
     "manager": {
-      "name": "Dhruv Muchhal",
-      "tenure_years": 3.4,
-      "funds_managed": 42,
+      "name": "Chirag Setalvad",
+      "tenure_years": 12.4,
+      "funds_managed": 6,
       "changed_last_12mo": false
     },
     "managers": [
       {
-        "name": "Dhruv Muchhal",
-        "tenure_years": 3.4,
-        "funds_managed": 42,
+        "name": "Chirag Setalvad",
+        "tenure_years": 12.4,
+        "funds_managed": 6,
         "changed_last_12mo": false
       },
       {
-        "name": "Chirag Setalvad",
-        "tenure_years": 12.3,
-        "funds_managed": 6,
+        "name": "Gopal Agrawal",
+        "tenure_years": 0.3,
+        "funds_managed": 8,
         "changed_last_12mo": false
       }
     ],
@@ -3659,30 +3683,30 @@
     "amc": "HSBC",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/hsbc-small-cap-fund-direct-growth",
-    "aum_cr": 18512.7,
-    "expense_ratio": 0.77,
+    "aum_cr": 17267.32,
+    "expense_ratio": 0.76,
     "manager": {
       "name": "Venugopal Manghat",
-      "tenure_years": 6.9,
+      "tenure_years": 7.0,
       "funds_managed": 5,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Venugopal Manghat",
-        "tenure_years": 6.9,
+        "tenure_years": 7.0,
         "funds_managed": 5,
         "changed_last_12mo": false
       },
       {
         "name": "Mayank Chaturvedi",
-        "tenure_years": 1.1,
+        "tenure_years": 1.2,
         "funds_managed": 20,
         "changed_last_12mo": false
       },
       {
         "name": "Dipan S. Parikh",
-        "tenure_years": 0.2,
+        "tenure_years": 0.3,
         "funds_managed": 21,
         "changed_last_12mo": false
       }
@@ -3773,24 +3797,24 @@
     "amc": "Helios",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/helios-small-cap-fund-direct-growth",
-    "aum_cr": 1885.23,
-    "expense_ratio": 0.85,
+    "aum_cr": 1896.29,
+    "expense_ratio": 0.81,
     "manager": {
       "name": "Pratik Singh",
-      "tenure_years": 1.0,
+      "tenure_years": 1.1,
       "funds_managed": 7,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Pratik Singh",
-        "tenure_years": 1.0,
+        "tenure_years": 1.1,
         "funds_managed": 7,
         "changed_last_12mo": false
       },
       {
         "name": "Alok Bahl",
-        "tenure_years": 1.0,
+        "tenure_years": 1.1,
         "funds_managed": 8,
         "changed_last_12mo": false
       }
@@ -3858,24 +3882,24 @@
     "amc": "ITI",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/iti-small-cap-fund-direct-growth",
-    "aum_cr": 3666.32,
+    "aum_cr": 3597.03,
     "expense_ratio": 0.84,
     "manager": {
       "name": "Dhimant Shah",
-      "tenure_years": 4.2,
+      "tenure_years": 4.3,
       "funds_managed": 8,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Dhimant Shah",
-        "tenure_years": 4.2,
+        "tenure_years": 4.3,
         "funds_managed": 8,
         "changed_last_12mo": false
       },
       {
         "name": "Alok Ranjan",
-        "tenure_years": 0.5,
+        "tenure_years": 0.6,
         "funds_managed": 9,
         "changed_last_12mo": false
       }
@@ -3966,24 +3990,24 @@
     "amc": "JM Financial",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/jm-small-cap-fund-direct-growth",
-    "aum_cr": 941.35,
-    "expense_ratio": 0.99,
+    "aum_cr": 870.72,
+    "expense_ratio": 0.98,
     "manager": {
       "name": "Satish Ramanathan",
-      "tenure_years": 2.1,
+      "tenure_years": 2.2,
       "funds_managed": 10,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Satish Ramanathan",
-        "tenure_years": 2.1,
+        "tenure_years": 2.2,
         "funds_managed": 10,
         "changed_last_12mo": false
       },
       {
         "name": "Ruchi Fozdar",
-        "tenure_years": 2.1,
+        "tenure_years": 2.2,
         "funds_managed": 17,
         "changed_last_12mo": false
       },
@@ -3995,7 +4019,7 @@
       },
       {
         "name": "Asit Bhandarkar",
-        "tenure_years": 2.4,
+        "tenure_years": 2.5,
         "funds_managed": 11,
         "changed_last_12mo": false
       }
@@ -4168,18 +4192,18 @@
     "amc": "LIC MF",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/lic-mf-small-cap-fund-direct-growth",
-    "aum_cr": 841.28,
-    "expense_ratio": 1.32,
+    "aum_cr": 805.0,
+    "expense_ratio": 1.29,
     "manager": {
       "name": "Sudhanshu Asthana",
-      "tenure_years": 0.2,
+      "tenure_years": 0.3,
       "funds_managed": 6,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Sudhanshu Asthana",
-        "tenure_years": 0.2,
+        "tenure_years": 0.3,
         "funds_managed": 6,
         "changed_last_12mo": false
       }
@@ -4270,18 +4294,18 @@
     "amc": "Mahindra Manulife",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/mahindra-manulife-small-cap-fund-direct-growth",
-    "aum_cr": 5372.85,
-    "expense_ratio": 0.93,
+    "aum_cr": 5180.24,
+    "expense_ratio": 0.9,
     "manager": {
       "name": "Krishna Sanghavi",
-      "tenure_years": 2.0,
+      "tenure_years": 2.1,
       "funds_managed": 6,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Krishna Sanghavi",
-        "tenure_years": 2.0,
+        "tenure_years": 2.1,
         "funds_managed": 6,
         "changed_last_12mo": false
       },
@@ -4293,7 +4317,7 @@
       },
       {
         "name": "Neelesh Dhamnaskar",
-        "tenure_years": 0.7,
+        "tenure_years": 0.8,
         "funds_managed": 7,
         "changed_last_12mo": false
       }
@@ -4384,24 +4408,24 @@
     "amc": "Mirae Asset",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/mirae-asset-small-cap-fund-direct-growth",
-    "aum_cr": 5819.32,
-    "expense_ratio": 0.68,
+    "aum_cr": 5646.67,
+    "expense_ratio": 0.66,
     "manager": {
       "name": "Siddharth Srivastava",
-      "tenure_years": 1.8,
+      "tenure_years": 1.9,
       "funds_managed": 9,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Siddharth Srivastava",
-        "tenure_years": 1.8,
+        "tenure_years": 1.9,
         "funds_managed": 9,
         "changed_last_12mo": false
       },
       {
         "name": "Varun Goel",
-        "tenure_years": 1.8,
+        "tenure_years": 1.9,
         "funds_managed": 3,
         "changed_last_12mo": false
       }
@@ -4478,49 +4502,49 @@
     "amc": "Motilal Oswal",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/motilal-oswal-small-cap-fund-direct-growth",
-    "aum_cr": 8297.97,
-    "expense_ratio": 0.88,
+    "aum_cr": 8096.27,
+    "expense_ratio": 0.85,
     "manager": {
       "name": "Bhalchandra Shinde",
-      "tenure_years": 0.8,
+      "tenure_years": 0.9,
       "funds_managed": 9,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Bhalchandra Shinde",
-        "tenure_years": 0.8,
+        "tenure_years": 0.9,
         "funds_managed": 9,
         "changed_last_12mo": false
       },
       {
         "name": "Rakesh Shetty",
-        "tenure_years": 2.9,
-        "funds_managed": 59,
+        "tenure_years": 3.0,
+        "funds_managed": 58,
         "changed_last_12mo": false
       },
       {
         "name": "Swapnil P Mayekar",
         "tenure_years": 1.0,
-        "funds_managed": 52,
+        "funds_managed": 51,
         "changed_last_12mo": false
       },
       {
         "name": "Ajay Khandelwal",
-        "tenure_years": 2.9,
+        "tenure_years": 3.0,
         "funds_managed": 15,
         "changed_last_12mo": false
       },
       {
         "name": "Varun Sharma",
-        "tenure_years": 0.3,
+        "tenure_years": 0.4,
         "funds_managed": 15,
         "changed_last_12mo": false
       },
       {
         "name": "Ankit Agarwal",
-        "tenure_years": 0.2,
-        "funds_managed": 12,
+        "tenure_years": 0.3,
+        "funds_managed": 13,
         "changed_last_12mo": false
       }
     ],
@@ -4610,36 +4634,36 @@
     "amc": "PGIM India",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/pgim-india-small-cap-fund-direct-growth",
-    "aum_cr": 1739.29,
-    "expense_ratio": 0.93,
+    "aum_cr": 1660.98,
+    "expense_ratio": 0.92,
     "manager": {
       "name": "Puneet Pal",
-      "tenure_years": 3.6,
+      "tenure_years": 3.7,
       "funds_managed": 20,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Puneet Pal",
-        "tenure_years": 3.6,
+        "tenure_years": 3.7,
         "funds_managed": 20,
         "changed_last_12mo": false
       },
       {
         "name": "Vinay Paharia",
-        "tenure_years": 3.6,
+        "tenure_years": 3.7,
         "funds_managed": 10,
         "changed_last_12mo": false
       },
       {
         "name": "Vivek Sharma",
-        "tenure_years": 2.5,
+        "tenure_years": 2.6,
         "funds_managed": 14,
         "changed_last_12mo": false
       },
       {
         "name": "Utsav Mehta",
-        "tenure_years": 2.5,
+        "tenure_years": 2.6,
         "funds_managed": 8,
         "changed_last_12mo": false
       }
@@ -4730,24 +4754,24 @@
     "amc": "Quantum",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/quantum-small-cap-fund-direct-growth",
-    "aum_cr": 261.75,
+    "aum_cr": 246.61,
     "expense_ratio": 0.83,
     "manager": {
       "name": "Abhilasha Satale",
-      "tenure_years": 3.0,
+      "tenure_years": 3.1,
       "funds_managed": 1,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Abhilasha Satale",
-        "tenure_years": 3.0,
+        "tenure_years": 3.1,
         "funds_managed": 1,
         "changed_last_12mo": false
       },
       {
         "name": "Chirag Mehta",
-        "tenure_years": 3.0,
+        "tenure_years": 3.1,
         "funds_managed": 7,
         "changed_last_12mo": false
       }
@@ -4838,18 +4862,24 @@
     "amc": "Sundaram",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/sundaram-smile-fund-direct-growth",
-    "aum_cr": 4106.99,
-    "expense_ratio": 0.99,
+    "aum_cr": 3862.2,
+    "expense_ratio": 0.96,
     "manager": {
       "name": "Rohit Seksaria",
-      "tenure_years": 4.0,
-      "funds_managed": 19,
+      "tenure_years": 4.1,
+      "funds_managed": 16,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Rohit Seksaria",
-        "tenure_years": 4.0,
+        "tenure_years": 4.1,
+        "funds_managed": 16,
+        "changed_last_12mo": false
+      },
+      {
+        "name": "Shalav Saket",
+        "tenure_years": 0.7,
         "funds_managed": 19,
         "changed_last_12mo": false
       }
@@ -4940,24 +4970,24 @@
     "amc": "Tata",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/tata-small-cap-fund-direct-growth",
-    "aum_cr": 13214.49,
-    "expense_ratio": 0.53,
+    "aum_cr": 11827.42,
+    "expense_ratio": 0.51,
     "manager": {
       "name": "Chandraprakash Padiyar",
-      "tenure_years": 8.0,
+      "tenure_years": 8.1,
       "funds_managed": 2,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Chandraprakash Padiyar",
-        "tenure_years": 8.0,
+        "tenure_years": 8.1,
         "funds_managed": 2,
         "changed_last_12mo": false
       },
       {
         "name": "Jeetendra Khatri",
-        "tenure_years": 3.1,
+        "tenure_years": 3.2,
         "funds_managed": 1,
         "changed_last_12mo": false
       }
@@ -5048,7 +5078,7 @@
     "amc": "The Wealth Co",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/the-wealth-company-small-cap-fund-direct-growth",
-    "aum_cr": 143.58,
+    "aum_cr": 145.47,
     "expense_ratio": 1.67,
     "manager": {
       "name": "Aparna Shanker",
@@ -5065,7 +5095,7 @@
       },
       {
         "name": "Chinmay Sathe",
-        "tenure_years": 0.3,
+        "tenure_years": 0.4,
         "funds_managed": 7,
         "changed_last_12mo": false
       }
@@ -5129,18 +5159,18 @@
     "amc": "UTI",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/uti-small-cap-fund-direct-growth",
-    "aum_cr": 5229.11,
-    "expense_ratio": 1.06,
+    "aum_cr": 5010.72,
+    "expense_ratio": 1.07,
     "manager": {
       "name": "Nitin Jain",
-      "tenure_years": 2.1,
+      "tenure_years": 2.2,
       "funds_managed": 2,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Nitin Jain",
-        "tenure_years": 2.1,
+        "tenure_years": 2.2,
         "funds_managed": 2,
         "changed_last_12mo": false
       }
@@ -5319,24 +5349,24 @@
     "amc": "Old Bridge",
     "category": "Focused",
     "scheme_url": "https://groww.in/mutual-funds/old-bridge-focused-fund-direct-growth",
-    "aum_cr": 4541.99,
-    "expense_ratio": 1.11,
+    "aum_cr": 4522.82,
+    "expense_ratio": 1.18,
     "manager": {
       "name": "Tarang Agrawal",
-      "tenure_years": 2.8,
+      "tenure_years": 2.9,
       "funds_managed": 1,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Tarang Agrawal",
-        "tenure_years": 2.8,
+        "tenure_years": 2.9,
         "funds_managed": 1,
         "changed_last_12mo": false
       },
       {
         "name": "Kenneth Andrade",
-        "tenure_years": 2.8,
+        "tenure_years": 2.9,
         "funds_managed": 3,
         "changed_last_12mo": false
       }
@@ -5426,30 +5456,30 @@
     "amc": "Trust MF",
     "category": "Flexi Cap",
     "scheme_url": "https://groww.in/mutual-funds/trustmf-flexi-cap-fund-direct-growth",
-    "aum_cr": 1005.65,
+    "aum_cr": 1020.18,
     "expense_ratio": 1.73,
     "manager": {
       "name": "Aakash Manghani",
-      "tenure_years": 2.6,
+      "tenure_years": 2.7,
       "funds_managed": 5,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Aakash Manghani",
-        "tenure_years": 2.6,
+        "tenure_years": 2.7,
         "funds_managed": 5,
         "changed_last_12mo": false
       },
       {
         "name": "Mihir Vora",
-        "tenure_years": 2.6,
+        "tenure_years": 2.7,
         "funds_managed": 6,
         "changed_last_12mo": false
       },
       {
         "name": "Saurabh Kataria",
-        "tenure_years": 0.5,
+        "tenure_years": 0.6,
         "funds_managed": 5,
         "changed_last_12mo": false
       }
@@ -5488,9 +5518,9 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 6.1,
+      "1y": 6.2,
       "3y": 15.1,
-      "5y": 14.4
+      "5y": 14.5
     },
     "rolling_consistency_3y_pct": null,
     "max_drawdown_5y_pct": -18.9,
@@ -5536,8 +5566,8 @@
     "amc": "Trust MF",
     "category": "Small Cap",
     "scheme_url": "https://groww.in/mutual-funds/trustmf-small-cap-fund-direct-growth",
-    "aum_cr": 3877.01,
-    "expense_ratio": 1.46,
+    "aum_cr": 3981.13,
+    "expense_ratio": 1.47,
     "manager": {
       "name": "Aakash Manghani",
       "tenure_years": 2.1,
@@ -5559,7 +5589,7 @@
       },
       {
         "name": "Saurabh Kataria",
-        "tenure_years": 0.5,
+        "tenure_years": 0.6,
         "funds_managed": 5,
         "changed_last_12mo": false
       }
@@ -5639,8 +5669,8 @@
     "amc": "Unifi",
     "category": "Flexi Cap",
     "scheme_url": "https://groww.in/mutual-funds/unifi-flexi-cap-fund-direct-growth",
-    "aum_cr": 238.73,
-    "expense_ratio": 1.42,
+    "aum_cr": 252.87,
+    "expense_ratio": 1.41,
     "manager": {
       "name": "Aejas Lakhani",
       "tenure_years": 1.5,
@@ -5701,9 +5731,9 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 6.1,
+      "1y": 6.2,
       "3y": 15.1,
-      "5y": 14.4
+      "5y": 14.5
     },
     "rolling_consistency_3y_pct": null,
     "max_drawdown_5y_pct": -13.2,
@@ -5735,30 +5765,30 @@
     "amc": "Capitalmind",
     "category": "Flexi Cap",
     "scheme_url": "https://groww.in/mutual-funds/capitalmind-flexi-cap-fund-direct-growth",
-    "aum_cr": 461.71,
-    "expense_ratio": 1.74,
+    "aum_cr": 464.63,
+    "expense_ratio": 1.76,
     "manager": {
       "name": "Prateek Jain",
-      "tenure_years": 1.2,
+      "tenure_years": 1.3,
       "funds_managed": 4,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Prateek Jain",
-        "tenure_years": 1.2,
-        "funds_managed": 4,
-        "changed_last_12mo": false
-      },
-      {
-        "name": "Anoop Vijaykumar",
         "tenure_years": 1.3,
         "funds_managed": 4,
         "changed_last_12mo": false
       },
       {
+        "name": "Anoop Vijaykumar",
+        "tenure_years": 1.4,
+        "funds_managed": 4,
+        "changed_last_12mo": false
+      },
+      {
         "name": "Divyansh Agnani",
-        "tenure_years": 0.5,
+        "tenure_years": 0.6,
         "funds_managed": 2,
         "changed_last_12mo": false
       }
@@ -5797,9 +5827,9 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 6.1,
+      "1y": 6.2,
       "3y": 15.1,
-      "5y": 14.4
+      "5y": 14.5
     },
     "rolling_consistency_3y_pct": null,
     "max_drawdown_5y_pct": -10.1,
@@ -5871,9 +5901,9 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 6.1,
+      "1y": 6.2,
       "3y": 15.1,
-      "5y": 14.4
+      "5y": 14.5
     },
     "rolling_consistency_3y_pct": null,
     "max_drawdown_5y_pct": -14.3,
@@ -5901,24 +5931,24 @@
     "amc": "The Wealth Co",
     "category": "Flexi Cap",
     "scheme_url": "https://groww.in/mutual-funds/the-wealth-company-flexi-cap-fund-direct-growth",
-    "aum_cr": 238.55,
+    "aum_cr": 233.9,
     "expense_ratio": 1.84,
     "manager": {
       "name": "Aparna Shanker",
-      "tenure_years": 1.1,
+      "tenure_years": 1.2,
       "funds_managed": 8,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Aparna Shanker",
-        "tenure_years": 1.1,
+        "tenure_years": 1.2,
         "funds_managed": 8,
         "changed_last_12mo": false
       },
       {
         "name": "Chinmay Sathe",
-        "tenure_years": 0.1,
+        "tenure_years": 0.2,
         "funds_managed": 7,
         "changed_last_12mo": false
       }
@@ -5957,9 +5987,9 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 6.1,
+      "1y": 6.2,
       "3y": 15.1,
-      "5y": 14.4
+      "5y": 14.5
     },
     "rolling_consistency_3y_pct": null,
     "max_drawdown_5y_pct": -16.1,
@@ -5987,24 +6017,24 @@
     "amc": "Abakkus",
     "category": "Flexi Cap",
     "scheme_url": "https://groww.in/mutual-funds/abakkus-flexi-cap-fund-direct-growth",
-    "aum_cr": 7843.87,
-    "expense_ratio": 0.83,
+    "aum_cr": 8158.79,
+    "expense_ratio": 0.8,
     "manager": {
       "name": "Abhishek Krishnaswami Srinivas",
-      "tenure_years": 0.6,
+      "tenure_years": 0.7,
       "funds_managed": 4,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Abhishek Krishnaswami Srinivas",
-        "tenure_years": 0.6,
+        "tenure_years": 0.7,
         "funds_managed": 4,
         "changed_last_12mo": false
       },
       {
         "name": "Sanjay Doshi",
-        "tenure_years": 0.9,
+        "tenure_years": 1.0,
         "funds_managed": 3,
         "changed_last_12mo": false
       }
@@ -6043,9 +6073,9 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 6.1,
+      "1y": 6.2,
       "3y": 15.1,
-      "5y": 14.4
+      "5y": 14.5
     },
     "rolling_consistency_3y_pct": null,
     "max_drawdown_5y_pct": -10.7,
@@ -6071,31 +6101,37 @@
     "amc": "Axis",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/axis-midcap-fund-direct-growth",
-    "aum_cr": 33527.8,
-    "expense_ratio": 0.8,
+    "aum_cr": 33309.32,
+    "expense_ratio": 0.77,
     "manager": {
       "name": "Krishnaa Narayan",
-      "tenure_years": 2.7,
+      "tenure_years": 2.8,
       "funds_managed": 26,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Krishnaa Narayan",
-        "tenure_years": 2.7,
+        "tenure_years": 2.8,
         "funds_managed": 26,
         "changed_last_12mo": false
       },
       {
         "name": "Nitin Arora",
-        "tenure_years": 3.2,
+        "tenure_years": 3.3,
         "funds_managed": 4,
         "changed_last_12mo": false
       },
       {
         "name": "Shreyash Devalkar",
-        "tenure_years": 9.9,
-        "funds_managed": 6,
+        "tenure_years": 10.0,
+        "funds_managed": 7,
+        "changed_last_12mo": false
+      },
+      {
+        "name": "Pratik Tibrewal",
+        "tenure_years": 0.3,
+        "funds_managed": 26,
         "changed_last_12mo": false
       }
     ],
@@ -6185,24 +6221,24 @@
     "amc": "Baroda BNP Paribas",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/bnp-paribas-mid-cap-fund-direct-growth",
-    "aum_cr": 2503.01,
+    "aum_cr": 2451.6,
     "expense_ratio": 0.78,
     "manager": {
       "name": "Rohan Korde",
-      "tenure_years": 0.5,
+      "tenure_years": 0.6,
       "funds_managed": 8,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Rohan Korde",
-        "tenure_years": 0.5,
+        "tenure_years": 0.6,
         "funds_managed": 8,
         "changed_last_12mo": false
       },
       {
         "name": "Ankeet Pandya",
-        "tenure_years": 0.3,
+        "tenure_years": 0.4,
         "funds_managed": 5,
         "changed_last_12mo": false
       }
@@ -6293,24 +6329,24 @@
     "amc": "Bandhan",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/bandhan-midcap-fund-direct-growth",
-    "aum_cr": 2519.21,
-    "expense_ratio": 0.76,
+    "aum_cr": 2518.23,
+    "expense_ratio": 0.74,
     "manager": {
       "name": "Ritika Behera",
-      "tenure_years": 3.1,
+      "tenure_years": 3.2,
       "funds_managed": 24,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Ritika Behera",
-        "tenure_years": 3.1,
+        "tenure_years": 3.2,
         "funds_managed": 24,
         "changed_last_12mo": false
       },
       {
         "name": "Gaurav Satra",
-        "tenure_years": 2.4,
+        "tenure_years": 2.5,
         "funds_managed": 24,
         "changed_last_12mo": false
       },
@@ -6413,24 +6449,24 @@
     "amc": "Canara Robeco",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/canara-robeco-mid-cap-fund-direct-growth",
-    "aum_cr": 4992.95,
-    "expense_ratio": 0.91,
+    "aum_cr": 4845.57,
+    "expense_ratio": 0.89,
     "manager": {
       "name": "Pranav Gokhale",
-      "tenure_years": 3.0,
+      "tenure_years": 3.1,
       "funds_managed": 5,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Pranav Gokhale",
-        "tenure_years": 3.0,
+        "tenure_years": 3.1,
         "funds_managed": 5,
         "changed_last_12mo": false
       },
       {
         "name": "Shridatta Bhandwaldar",
-        "tenure_years": 4.0,
+        "tenure_years": 4.1,
         "funds_managed": 11,
         "changed_last_12mo": false
       }
@@ -6610,18 +6646,18 @@
     "amc": "Edelweiss",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/edelweiss-mid-and-small-cap-fund-direct-growth",
-    "aum_cr": 19230.16,
-    "expense_ratio": 0.69,
+    "aum_cr": 18724.52,
+    "expense_ratio": 0.71,
     "manager": {
       "name": "Trideep Bhattacharya",
-      "tenure_years": 5.1,
+      "tenure_years": 5.2,
       "funds_managed": 11,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Trideep Bhattacharya",
-        "tenure_years": 5.1,
+        "tenure_years": 5.2,
         "funds_managed": 11,
         "changed_last_12mo": false
       },
@@ -6633,14 +6669,14 @@
       },
       {
         "name": "Mehul Dalmia",
-        "tenure_years": 0.2,
+        "tenure_years": 0.3,
         "funds_managed": 4,
         "changed_last_12mo": false
       },
       {
-        "name": "Sumanta Khan",
+        "name": "Sahil Shah",
         "tenure_years": 0.1,
-        "funds_managed": 4,
+        "funds_managed": 2,
         "changed_last_12mo": false
       }
     ],
@@ -6730,30 +6766,30 @@
     "amc": "Franklin",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/franklin-india-mid-cap-fund-direct-growth",
-    "aum_cr": 12155.57,
+    "aum_cr": 11629.02,
     "expense_ratio": 1.14,
     "manager": {
       "name": "Sandeep Manam",
-      "tenure_years": 5.0,
+      "tenure_years": 5.1,
       "funds_managed": 22,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Sandeep Manam",
-        "tenure_years": 5.0,
+        "tenure_years": 5.1,
         "funds_managed": 22,
         "changed_last_12mo": false
       },
       {
         "name": "R Janakiraman",
-        "tenure_years": 13.8,
+        "tenure_years": 13.9,
         "funds_managed": 9,
         "changed_last_12mo": false
       },
       {
         "name": "Akhil Kalluri",
-        "tenure_years": 4.7,
+        "tenure_years": 4.8,
         "funds_managed": 3,
         "changed_last_12mo": false
       }
@@ -6845,7 +6881,7 @@
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/hsbc-mid-cap-fund-direct-growth",
     "aum_cr": 1082.16,
-    "expense_ratio": 0.76,
+    "expense_ratio": 0.74,
     "manager": {
       "name": "Ankur Arora",
       "tenure_years": 0.3,
@@ -6925,24 +6961,24 @@
     "amc": "ICICI Prudential",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/icici-prudential-midcap-fund-direct-growth",
-    "aum_cr": 7960.87,
-    "expense_ratio": 1.1,
+    "aum_cr": 7695.3,
+    "expense_ratio": 1.09,
     "manager": {
       "name": "Sharmila D'Silva",
-      "tenure_years": 4.3,
+      "tenure_years": 4.4,
       "funds_managed": 50,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Sharmila D'Silva",
-        "tenure_years": 4.3,
+        "tenure_years": 4.4,
         "funds_managed": 50,
         "changed_last_12mo": false
       },
       {
         "name": "Lalit Kumar",
-        "tenure_years": 4.2,
+        "tenure_years": 4.3,
         "funds_managed": 4,
         "changed_last_12mo": false
       }
@@ -7033,18 +7069,18 @@
     "amc": "Invesco",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/invesco-india-mid-cap-fund-direct-growth",
-    "aum_cr": 15748.83,
-    "expense_ratio": 0.76,
+    "aum_cr": 15831.37,
+    "expense_ratio": 0.74,
     "manager": {
       "name": "Aditya Khemani",
-      "tenure_years": 3.0,
+      "tenure_years": 3.1,
       "funds_managed": 6,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Aditya Khemani",
-        "tenure_years": 3.0,
+        "tenure_years": 3.1,
         "funds_managed": 6,
         "changed_last_12mo": false
       }
@@ -7135,24 +7171,24 @@
     "amc": "ITI",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/iti-mid-cap-fund-direct-growth",
-    "aum_cr": 1452.83,
+    "aum_cr": 1392.05,
     "expense_ratio": 0.88,
     "manager": {
       "name": "Dhimant Shah",
-      "tenure_years": 4.1,
+      "tenure_years": 4.2,
       "funds_managed": 8,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Dhimant Shah",
-        "tenure_years": 4.1,
+        "tenure_years": 4.2,
         "funds_managed": 8,
         "changed_last_12mo": false
       },
       {
         "name": "Alok Ranjan",
-        "tenure_years": 0.5,
+        "tenure_years": 0.6,
         "funds_managed": 9,
         "changed_last_12mo": false
       }
@@ -7243,24 +7279,24 @@
     "amc": "JM Financial",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/jm-midcap-fund-direct-growth",
-    "aum_cr": 1303.39,
-    "expense_ratio": 0.95,
+    "aum_cr": 1241.07,
+    "expense_ratio": 0.91,
     "manager": {
       "name": "Ruchi Fozdar",
-      "tenure_years": 2.1,
+      "tenure_years": 2.2,
       "funds_managed": 17,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Ruchi Fozdar",
-        "tenure_years": 2.1,
+        "tenure_years": 2.2,
         "funds_managed": 17,
         "changed_last_12mo": false
       },
       {
         "name": "Satish Ramanathan",
-        "tenure_years": 4.0,
+        "tenure_years": 4.1,
         "funds_managed": 10,
         "changed_last_12mo": false
       },
@@ -7272,7 +7308,7 @@
       },
       {
         "name": "Asit Bhandarkar",
-        "tenure_years": 2.1,
+        "tenure_years": 2.2,
         "funds_managed": 11,
         "changed_last_12mo": false
       }
@@ -7452,18 +7488,18 @@
     "amc": "LIC MF",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/lic-mf-midcap-fund-direct-growth",
-    "aum_cr": 369.21,
+    "aum_cr": 352.75,
     "expense_ratio": 1.98,
     "manager": {
       "name": "Sudhanshu Asthana",
-      "tenure_years": 0.2,
+      "tenure_years": 0.3,
       "funds_managed": 6,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Sudhanshu Asthana",
-        "tenure_years": 0.2,
+        "tenure_years": 0.3,
         "funds_managed": 6,
         "changed_last_12mo": false
       }
@@ -7554,30 +7590,30 @@
     "amc": "Mahindra Manulife",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/mahindra-manulife-mid-cap-fund-direct-growth",
-    "aum_cr": 5058.42,
-    "expense_ratio": 0.76,
+    "aum_cr": 4892.19,
+    "expense_ratio": 0.78,
     "manager": {
       "name": "Kirti Dalvi",
-      "tenure_years": 1.9,
+      "tenure_years": 2.0,
       "funds_managed": 7,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Kirti Dalvi",
-        "tenure_years": 1.9,
+        "tenure_years": 2.0,
         "funds_managed": 7,
         "changed_last_12mo": false
       },
       {
         "name": "Neelesh Dhamnaskar",
-        "tenure_years": 0.7,
+        "tenure_years": 0.8,
         "funds_managed": 7,
         "changed_last_12mo": false
       },
       {
         "name": "Krishna Sanghavi",
-        "tenure_years": 2.0,
+        "tenure_years": 2.1,
         "funds_managed": 6,
         "changed_last_12mo": false
       }
@@ -7668,18 +7704,18 @@
     "amc": "Mirae Asset",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/mirae-asset-midcap-fund-direct-growth",
-    "aum_cr": 19538.5,
-    "expense_ratio": 0.96,
+    "aum_cr": 18851.47,
+    "expense_ratio": 0.95,
     "manager": {
       "name": "Ankit Jain",
-      "tenure_years": 7.3,
+      "tenure_years": 7.4,
       "funds_managed": 3,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Ankit Jain",
-        "tenure_years": 7.3,
+        "tenure_years": 7.4,
         "funds_managed": 3,
         "changed_last_12mo": false
       }
@@ -7770,30 +7806,30 @@
     "amc": "Nippon India",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/nippon-india-growth-mid-cap-fund-direct-growth",
-    "aum_cr": 50176.01,
-    "expense_ratio": 0.79,
+    "aum_cr": 48905.07,
+    "expense_ratio": 0.78,
     "manager": {
       "name": "Rupesh Patel",
-      "tenure_years": 3.8,
+      "tenure_years": 3.9,
       "funds_managed": 2,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Rupesh Patel",
-        "tenure_years": 3.8,
+        "tenure_years": 3.9,
         "funds_managed": 2,
         "changed_last_12mo": false
       },
       {
         "name": "Amber Singhania",
-        "tenure_years": 0.6,
+        "tenure_years": 0.7,
         "funds_managed": 44,
         "changed_last_12mo": false
       },
       {
         "name": "Kinjal Desai",
-        "tenure_years": 8.4,
+        "tenure_years": 8.5,
         "funds_managed": 47,
         "changed_last_12mo": false
       }
@@ -7884,36 +7920,36 @@
     "amc": "PGIM India",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/pgim-india-midcap-fund-direct-growth",
-    "aum_cr": 10537.31,
-    "expense_ratio": 0.78,
+    "aum_cr": 10222.8,
+    "expense_ratio": 0.79,
     "manager": {
       "name": "Vinay Paharia",
-      "tenure_years": 3.6,
+      "tenure_years": 3.7,
       "funds_managed": 10,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Vinay Paharia",
-        "tenure_years": 3.6,
+        "tenure_years": 3.7,
         "funds_managed": 10,
         "changed_last_12mo": false
       },
       {
         "name": "Vivek Sharma",
-        "tenure_years": 2.5,
+        "tenure_years": 2.6,
         "funds_managed": 14,
         "changed_last_12mo": false
       },
       {
         "name": "Utsav Mehta",
-        "tenure_years": 3.0,
+        "tenure_years": 3.1,
         "funds_managed": 8,
         "changed_last_12mo": false
       },
       {
         "name": "Puneet Pal",
-        "tenure_years": 4.3,
+        "tenure_years": 4.4,
         "funds_managed": 20,
         "changed_last_12mo": false
       }
@@ -8004,24 +8040,24 @@
     "amc": "SBI",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/sbi-magnum-midcap-fund-direct-growth",
-    "aum_cr": 23282.2,
+    "aum_cr": 22276.81,
     "expense_ratio": 1.02,
     "manager": {
       "name": "Bhavin Vithlani",
-      "tenure_years": 2.6,
+      "tenure_years": 2.7,
       "funds_managed": 2,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Bhavin Vithlani",
-        "tenure_years": 2.6,
+        "tenure_years": 2.7,
         "funds_managed": 2,
         "changed_last_12mo": false
       },
       {
         "name": "Pradeep Kesavan",
-        "tenure_years": 2.9,
+        "tenure_years": 3.0,
         "funds_managed": 46,
         "changed_last_12mo": false
       }
@@ -8112,8 +8148,8 @@
     "amc": "Tata",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/tata-mid-cap-growth-fund-direct-growth",
-    "aum_cr": 5859.97,
-    "expense_ratio": 0.84,
+    "aum_cr": 5712.63,
+    "expense_ratio": 0.81,
     "manager": {
       "name": "Satish Chandra Mishra",
       "tenure_years": 5.7,
@@ -8214,24 +8250,24 @@
     "amc": "Union",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/union-midcap-fund-direct-growth",
-    "aum_cr": 1905.76,
-    "expense_ratio": 1.05,
+    "aum_cr": 1872.16,
+    "expense_ratio": 1.04,
     "manager": {
       "name": "Pratik Dharmshi",
-      "tenure_years": 1.9,
+      "tenure_years": 2.0,
       "funds_managed": 8,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Pratik Dharmshi",
-        "tenure_years": 1.9,
+        "tenure_years": 2.0,
         "funds_managed": 8,
         "changed_last_12mo": false
       },
       {
         "name": "Gaurav Chopra",
-        "tenure_years": 3.8,
+        "tenure_years": 3.9,
         "funds_managed": 9,
         "changed_last_12mo": false
       }
@@ -8322,18 +8358,18 @@
     "amc": "UTI",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/uti-mid-cap-fund-direct-growth",
-    "aum_cr": 11919.69,
+    "aum_cr": 11566.09,
     "expense_ratio": 1.27,
     "manager": {
       "name": "Vishal Chopda",
-      "tenure_years": 1.4,
+      "tenure_years": 1.5,
       "funds_managed": 2,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Vishal Chopda",
-        "tenure_years": 1.4,
+        "tenure_years": 1.5,
         "funds_managed": 2,
         "changed_last_12mo": false
       }
@@ -8424,24 +8460,24 @@
     "amc": "WhiteOak",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/whiteoak-capital-mid-cap-fund-direct-growth",
-    "aum_cr": 8399.71,
-    "expense_ratio": 0.95,
+    "aum_cr": 7785.51,
+    "expense_ratio": 0.94,
     "manager": {
       "name": "Ramesh Mantri",
-      "tenure_years": 4.2,
+      "tenure_years": 4.3,
       "funds_managed": 20,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Ramesh Mantri",
-        "tenure_years": 4.2,
+        "tenure_years": 4.3,
         "funds_managed": 20,
         "changed_last_12mo": false
       },
       {
         "name": "Piyush Baranwal",
-        "tenure_years": 4.2,
+        "tenure_years": 4.3,
         "funds_managed": 22,
         "changed_last_12mo": false
       },
@@ -8453,13 +8489,13 @@
       },
       {
         "name": "Dheeresh Pathak",
-        "tenure_years": 2.6,
+        "tenure_years": 2.7,
         "funds_managed": 19,
         "changed_last_12mo": false
       },
       {
         "name": "Ashish Agrawal",
-        "tenure_years": 1.8,
+        "tenure_years": 1.9,
         "funds_managed": 21,
         "changed_last_12mo": false
       }
@@ -8550,55 +8586,55 @@
     "amc": "Quant",
     "category": "Mid Cap",
     "scheme_url": "https://groww.in/mutual-funds/quant-mid-cap-fund-direct-growth",
-    "aum_cr": 7653.83,
-    "expense_ratio": 1.21,
+    "aum_cr": 7477.7,
+    "expense_ratio": 1.17,
     "manager": {
       "name": "Varun Pattani",
-      "tenure_years": 1.7,
+      "tenure_years": 1.8,
       "funds_managed": 26,
       "changed_last_12mo": false
     },
     "managers": [
       {
         "name": "Varun Pattani",
-        "tenure_years": 1.7,
+        "tenure_years": 1.8,
         "funds_managed": 26,
         "changed_last_12mo": false
       },
       {
         "name": "Ayusha Kumbhat",
-        "tenure_years": 1.7,
+        "tenure_years": 1.8,
         "funds_managed": 25,
         "changed_last_12mo": false
       },
       {
         "name": "Sameer Kate",
         "tenure_years": 1.7,
-        "funds_managed": 35,
+        "funds_managed": 37,
         "changed_last_12mo": false
       },
       {
         "name": "Sanjeev Sharma",
-        "tenure_years": 7.1,
-        "funds_managed": 38,
+        "tenure_years": 7.2,
+        "funds_managed": 40,
         "changed_last_12mo": false
       },
       {
         "name": "Sandeep Tandon",
-        "tenure_years": 1.7,
+        "tenure_years": 1.8,
         "funds_managed": 29,
         "changed_last_12mo": false
       },
       {
         "name": "Ankit A Pande",
-        "tenure_years": 6.5,
+        "tenure_years": 6.6,
         "funds_managed": 30,
         "changed_last_12mo": false
       },
       {
         "name": "Yug Tibrewal",
         "tenure_years": 1.7,
-        "funds_managed": 28,
+        "funds_managed": 30,
         "changed_last_12mo": false
       }
     ],
