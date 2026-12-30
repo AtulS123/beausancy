@@ -91,9 +91,9 @@
       "5y": 12.4
     },
     "category_avg_returns": {
-      "1y": 5.1,
-      "3y": 12.8,
-      "5y": 13.8
+      "1y": 5.0,
+      "3y": 12.9,
+      "5y": 14.0
     },
     "rolling_consistency_3y_pct": 85,
     "max_drawdown_5y_pct": -17.5,
@@ -199,9 +199,9 @@
       "5y": 18.9
     },
     "category_avg_returns": {
-      "1y": 5.1,
-      "3y": 12.8,
-      "5y": 13.8
+      "1y": 5.0,
+      "3y": 12.9,
+      "5y": 14.0
     },
     "rolling_consistency_3y_pct": 66,
     "max_drawdown_5y_pct": -13.3,
@@ -415,7 +415,7 @@
       "5y": 17.5
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -553,7 +553,7 @@
       "5y": 18.1
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -661,7 +661,7 @@
       "5y": 13.4
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -1369,9 +1369,9 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 5.1,
-      "3y": 12.8,
-      "5y": 13.8
+      "1y": 5.0,
+      "3y": 12.9,
+      "5y": 14.0
     },
     "rolling_consistency_3y_pct": 100,
     "max_drawdown_5y_pct": -15.6,
@@ -1413,6 +1413,114 @@
       18.25,
       20.26,
       19.97
+    ]
+  },
+  {
+    "id": "120348",
+    "name": "Invesco India Contra Fund",
+    "amc": "Invesco",
+    "category": "Flexi Cap",
+    "scheme_url": "https://groww.in/mutual-funds/invesco-india-contra-fund-direct-growth",
+    "aum_cr": 19227.9,
+    "expense_ratio": 0.73,
+    "manager": {
+      "name": "Taher Badshah",
+      "tenure_years": 9.9,
+      "funds_managed": 7,
+      "changed_last_12mo": false
+    },
+    "managers": [
+      {
+        "name": "Taher Badshah",
+        "tenure_years": 9.9,
+        "funds_managed": 7,
+        "changed_last_12mo": false
+      },
+      {
+        "name": "Deepak Gupta",
+        "tenure_years": 0.2,
+        "funds_managed": 10,
+        "changed_last_12mo": false
+      }
+    ],
+    "style": {
+      "declared": "Contra",
+      "actual": "Value",
+      "r_squared": 0.85,
+      "match": "strict",
+      "basis": "Value"
+    },
+    "concentration": {
+      "top_10_pct": 35.1,
+      "num_stocks": 76,
+      "top_sector_pct": 24.6,
+      "top_sectors": [
+        {
+          "name": "Financial",
+          "pct": 24.6
+        },
+        {
+          "name": "Services",
+          "pct": 13.4
+        },
+        {
+          "name": "Healthcare",
+          "pct": 12.0
+        }
+      ]
+    },
+    "inception_date": "2013-01-02",
+    "nav": 169.18,
+    "returns": {
+      "1y": 3.9,
+      "3y": 13.2,
+      "5y": 14.8
+    },
+    "category_avg_returns": {
+      "1y": 5.0,
+      "3y": 12.9,
+      "5y": 14.0
+    },
+    "rolling_consistency_3y_pct": 87,
+    "max_drawdown_5y_pct": -18.6,
+    "recovery_months": 20,
+    "nav_history_3y": [
+      121.58,
+      125.05,
+      125.53,
+      132.72,
+      135.65,
+      145.32,
+      154.78,
+      158.98,
+      163.77,
+      155.38,
+      156.4,
+      156.16,
+      146.45,
+      135.1,
+      144.77,
+      149.98,
+      154.5,
+      160.54,
+      159.17,
+      155.3,
+      155.5,
+      161.69,
+      163.58,
+      162.81,
+      156.32,
+      155.84,
+      137.65,
+      150.96,
+      151.6,
+      156.19,
+      159.97,
+      164.2,
+      152.8,
+      152.34,
+      171.26,
+      169.18
     ]
   },
   {
@@ -1585,9 +1693,9 @@
       "5y": 14.1
     },
     "category_avg_returns": {
-      "1y": 5.1,
-      "3y": 12.8,
-      "5y": 13.8
+      "1y": 5.0,
+      "3y": 12.9,
+      "5y": 14.0
     },
     "rolling_consistency_3y_pct": 100,
     "max_drawdown_5y_pct": -16.5,
@@ -1737,6 +1845,114 @@
       93.92,
       105.63,
       102.73
+    ]
+  },
+  {
+    "id": "135800",
+    "name": "Tata Digital India Fund",
+    "amc": "Tata",
+    "category": "Others",
+    "scheme_url": "https://groww.in/mutual-funds/tata-digital-india-fund-direct-growth",
+    "aum_cr": 9985.39,
+    "expense_ratio": 0.7,
+    "manager": {
+      "name": "Hasmukh Vishariya",
+      "tenure_years": 1.8,
+      "funds_managed": 10,
+      "changed_last_12mo": false
+    },
+    "managers": [
+      {
+        "name": "Hasmukh Vishariya",
+        "tenure_years": 1.8,
+        "funds_managed": 10,
+        "changed_last_12mo": false
+      },
+      {
+        "name": "Meeta Shetty",
+        "tenure_years": 8.1,
+        "funds_managed": 3,
+        "changed_last_12mo": false
+      }
+    ],
+    "style": {
+      "declared": "Sectoral",
+      "actual": "Growth",
+      "r_squared": 0.54,
+      "match": "drifted",
+      "basis": "Growth"
+    },
+    "concentration": {
+      "top_10_pct": 65.7,
+      "num_stocks": 45,
+      "top_sector_pct": 63.1,
+      "top_sectors": [
+        {
+          "name": "Technology",
+          "pct": 63.1
+        },
+        {
+          "name": "Services",
+          "pct": 16.7
+        },
+        {
+          "name": "Communication",
+          "pct": 5.6
+        }
+      ]
+    },
+    "inception_date": "2015-12-29",
+    "nav": 49.42,
+    "returns": {
+      "1y": -15.4,
+      "3y": 1.5,
+      "5y": 2.3
+    },
+    "category_avg_returns": {
+      "1y": -15.4,
+      "3y": 1.5,
+      "5y": 2.3
+    },
+    "rolling_consistency_3y_pct": 100,
+    "max_drawdown_5y_pct": -33.3,
+    "recovery_months": 9,
+    "nav_history_3y": [
+      48.99,
+      50.57,
+      48.44,
+      47.43,
+      46.57,
+      51.88,
+      57.48,
+      60.43,
+      59.98,
+      58.32,
+      61.79,
+      62.4,
+      59.43,
+      52.56,
+      51.9,
+      51.76,
+      54.7,
+      56.92,
+      53.52,
+      53.46,
+      52.06,
+      54.92,
+      56.31,
+      57.03,
+      55.95,
+      46.82,
+      43.87,
+      45.98,
+      46.16,
+      44.22,
+      49.5,
+      50.37,
+      45.57,
+      49.21,
+      51.27,
+      49.42
     ]
   },
   {
@@ -2023,9 +2239,9 @@
       "5y": 9.7
     },
     "category_avg_returns": {
-      "1y": 5.1,
-      "3y": 12.8,
-      "5y": 13.8
+      "1y": 5.0,
+      "3y": 12.9,
+      "5y": 14.0
     },
     "rolling_consistency_3y_pct": 61,
     "max_drawdown_5y_pct": -22.6,
@@ -2131,7 +2347,7 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -2213,7 +2429,7 @@
       "5y": 14.6
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -2339,7 +2555,7 @@
       "5y": 15.7
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -2453,7 +2669,7 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -2555,7 +2771,7 @@
       "5y": 19.9
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -2663,7 +2879,7 @@
       "5y": 18.2
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -2771,7 +2987,7 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -2879,7 +3095,7 @@
       "5y": 13.4
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -2981,7 +3197,7 @@
       "5y": 16.7
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -3101,7 +3317,7 @@
       "5y": 15.6
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -3215,7 +3431,7 @@
       "5y": 15.1
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -3323,7 +3539,7 @@
       "5y": 13.7
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -3437,7 +3653,7 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -3481,92 +3697,6 @@
       93.25,
       103.12,
       103.45
-    ]
-  },
-  {
-    "id": "153912",
-    "name": "Helios Small Cap Fund",
-    "amc": "Helios",
-    "category": "Small Cap",
-    "scheme_url": "https://groww.in/mutual-funds/helios-small-cap-fund-direct-growth",
-    "aum_cr": 1896.29,
-    "expense_ratio": 0.81,
-    "manager": {
-      "name": "Pratik Singh",
-      "tenure_years": 1.1,
-      "funds_managed": 7,
-      "changed_last_12mo": false
-    },
-    "managers": [
-      {
-        "name": "Pratik Singh",
-        "tenure_years": 1.1,
-        "funds_managed": 7,
-        "changed_last_12mo": false
-      },
-      {
-        "name": "Alok Bahl",
-        "tenure_years": 1.1,
-        "funds_managed": 8,
-        "changed_last_12mo": false
-      }
-    ],
-    "style": {
-      "declared": "Small Cap",
-      "actual": "Blend",
-      "r_squared": 0.0,
-      "match": "moderate",
-      "basis": "Blend"
-    },
-    "concentration": {
-      "top_10_pct": 18.8,
-      "num_stocks": 79,
-      "top_sector_pct": 25.2,
-      "top_sectors": [
-        {
-          "name": "Services",
-          "pct": 25.2
-        },
-        {
-          "name": "Capital Goods",
-          "pct": 18.1
-        },
-        {
-          "name": "Financial",
-          "pct": 12.0
-        }
-      ]
-    },
-    "inception_date": "2025-11-28",
-    "nav": 12.01,
-    "returns": {
-      "1y": 21.7,
-      "3y": null,
-      "5y": null
-    },
-    "category_avg_returns": {
-      "1y": 13.9,
-      "3y": 11.7,
-      "5y": 15.6
-    },
-    "rolling_consistency_3y_pct": null,
-    "max_drawdown_5y_pct": -16.9,
-    "recovery_months": 1,
-    "nav_history_3y": [
-      10.04,
-      9.83,
-      9.22,
-      9.29,
-      8.44,
-      9.85,
-      10.31,
-      11.09,
-      11.12,
-      11.75,
-      11.47,
-      10.87,
-      11.78,
-      12.01
     ]
   },
   {
@@ -3631,7 +3761,7 @@
       "5y": 20.5
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -3751,7 +3881,7 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -3834,7 +3964,7 @@
       "5y": 12.0
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -3881,24 +4011,36 @@
     ]
   },
   {
-    "id": "152004",
-    "name": "LIC MF Small Cap Fund",
-    "amc": "LIC MF",
+    "id": "150915",
+    "name": "Mahindra Manulife Small Cap Fund",
+    "amc": "Mahindra Manulife",
     "category": "Small Cap",
-    "scheme_url": "https://groww.in/mutual-funds/lic-mf-small-cap-fund-direct-growth",
-    "aum_cr": 805.0,
-    "expense_ratio": 1.29,
+    "scheme_url": "https://groww.in/mutual-funds/mahindra-manulife-small-cap-fund-direct-growth",
+    "aum_cr": 5180.24,
+    "expense_ratio": 0.9,
     "manager": {
-      "name": "Sudhanshu Asthana",
-      "tenure_years": 0.3,
+      "name": "Krishna Sanghavi",
+      "tenure_years": 2.1,
       "funds_managed": 6,
       "changed_last_12mo": false
     },
     "managers": [
       {
-        "name": "Sudhanshu Asthana",
-        "tenure_years": 0.3,
+        "name": "Krishna Sanghavi",
+        "tenure_years": 2.1,
         "funds_managed": 6,
+        "changed_last_12mo": false
+      },
+      {
+        "name": "Vishal Jajoo",
+        "tenure_years": 1.9,
+        "funds_managed": 6,
+        "changed_last_12mo": false
+      },
+      {
+        "name": "Neelesh Dhamnaskar",
+        "tenure_years": 0.8,
+        "funds_managed": 7,
         "changed_last_12mo": false
       }
     ],
@@ -3910,76 +4052,76 @@
       "basis": "Blend"
     },
     "concentration": {
-      "top_10_pct": 26.2,
-      "num_stocks": 60,
-      "top_sector_pct": 28.7,
+      "top_10_pct": 24.4,
+      "num_stocks": 72,
+      "top_sector_pct": 16.1,
       "top_sectors": [
         {
-          "name": "Capital Goods",
-          "pct": 28.7
-        },
-        {
-          "name": "Consumer Staples",
-          "pct": 14.7
-        },
-        {
           "name": "Financial",
-          "pct": 9.2
+          "pct": 16.1
+        },
+        {
+          "name": "Healthcare",
+          "pct": 14.2
+        },
+        {
+          "name": "Capital Goods",
+          "pct": 11.7
         }
       ]
     },
-    "inception_date": "2023-07-31",
-    "nav": 40.32,
+    "inception_date": "2022-12-14",
+    "nav": 23.83,
     "returns": {
-      "1y": 21.9,
-      "3y": 15.1,
+      "1y": 16.9,
+      "3y": 15.2,
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
     "rolling_consistency_3y_pct": 100,
-    "max_drawdown_5y_pct": -27.0,
-    "recovery_months": 17,
+    "max_drawdown_5y_pct": -26.0,
+    "recovery_months": 16,
     "nav_history_3y": [
-      28.31,
-      28.23,
-      27.35,
-      29.98,
-      31.28,
-      34.79,
-      36.23,
-      37.14,
-      37.61,
-      36.46,
-      37.14,
-      37.75,
-      33.91,
-      28.41,
-      30.87,
-      30.85,
-      33.14,
-      34.2,
-      34.14,
-      32.96,
-      33.71,
-      34.45,
-      33.32,
-      33.16,
-      31.37,
-      32.07,
-      29.3,
-      34.64,
-      36.07,
-      38.05,
-      37.9,
-      40.56,
-      39.75,
-      37.15,
-      40.27,
-      40.32
+      17.09,
+      16.73,
+      16.64,
+      18.13,
+      18.34,
+      19.71,
+      21.14,
+      21.66,
+      22.12,
+      21.06,
+      20.81,
+      20.65,
+      18.56,
+      16.41,
+      17.8,
+      18.07,
+      19.31,
+      20.3,
+      20.07,
+      19.56,
+      19.86,
+      20.97,
+      20.52,
+      20.39,
+      19.24,
+      19.5,
+      18.07,
+      20.83,
+      21.18,
+      22.46,
+      22.85,
+      24.25,
+      23.46,
+      22.39,
+      24.1,
+      23.83
     ]
   },
   {
@@ -4044,7 +4186,7 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -4075,6 +4217,138 @@
       11.96,
       12.89,
       12.76
+    ]
+  },
+  {
+    "id": "152237",
+    "name": "Motilal Oswal Small Cap Fund",
+    "amc": "Motilal Oswal",
+    "category": "Small Cap",
+    "scheme_url": "https://groww.in/mutual-funds/motilal-oswal-small-cap-fund-direct-growth",
+    "aum_cr": 8096.27,
+    "expense_ratio": 0.85,
+    "manager": {
+      "name": "Bhalchandra Shinde",
+      "tenure_years": 0.9,
+      "funds_managed": 9,
+      "changed_last_12mo": false
+    },
+    "managers": [
+      {
+        "name": "Bhalchandra Shinde",
+        "tenure_years": 0.9,
+        "funds_managed": 9,
+        "changed_last_12mo": false
+      },
+      {
+        "name": "Rakesh Shetty",
+        "tenure_years": 3.0,
+        "funds_managed": 58,
+        "changed_last_12mo": false
+      },
+      {
+        "name": "Swapnil P Mayekar",
+        "tenure_years": 1.0,
+        "funds_managed": 51,
+        "changed_last_12mo": false
+      },
+      {
+        "name": "Ajay Khandelwal",
+        "tenure_years": 3.0,
+        "funds_managed": 15,
+        "changed_last_12mo": false
+      },
+      {
+        "name": "Varun Sharma",
+        "tenure_years": 0.4,
+        "funds_managed": 15,
+        "changed_last_12mo": false
+      },
+      {
+        "name": "Ankit Agarwal",
+        "tenure_years": 0.3,
+        "funds_managed": 13,
+        "changed_last_12mo": false
+      }
+    ],
+    "style": {
+      "declared": "Small Cap",
+      "actual": "Quality-Growth",
+      "r_squared": 0.0,
+      "match": "moderate",
+      "basis": "Quality"
+    },
+    "concentration": {
+      "top_10_pct": 32.2,
+      "num_stocks": 54,
+      "top_sector_pct": 13.9,
+      "top_sectors": [
+        {
+          "name": "Capital Goods",
+          "pct": 13.9
+        },
+        {
+          "name": "Healthcare",
+          "pct": 13.3
+        },
+        {
+          "name": "Financial",
+          "pct": 12.9
+        }
+      ]
+    },
+    "inception_date": "2023-12-29",
+    "nav": 17.86,
+    "returns": {
+      "1y": 24.3,
+      "3y": null,
+      "5y": null
+    },
+    "category_avg_returns": {
+      "1y": 13.8,
+      "3y": 11.7,
+      "5y": 15.6
+    },
+    "rolling_consistency_3y_pct": null,
+    "max_drawdown_5y_pct": -23.7,
+    "recovery_months": 14,
+    "nav_history_3y": [
+      10.37,
+      10.5,
+      10.46,
+      11.29,
+      11.24,
+      12.26,
+      12.96,
+      13.6,
+      14.03,
+      13.93,
+      14.5,
+      14.94,
+      13.43,
+      11.83,
+      12.68,
+      12.71,
+      14.04,
+      14.5,
+      14.19,
+      13.84,
+      14.07,
+      14.81,
+      14.63,
+      14.33,
+      13.53,
+      13.84,
+      12.56,
+      14.8,
+      15.39,
+      16.55,
+      17.05,
+      17.79,
+      17.34,
+      16.47,
+      17.71,
+      17.86
     ]
   },
   {
@@ -4151,7 +4425,7 @@
       "5y": 13.1
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -4259,7 +4533,7 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -4367,7 +4641,7 @@
       "5y": 15.3
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -4475,7 +4749,7 @@
       "5y": 12.8
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -4583,7 +4857,7 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -4659,7 +4933,7 @@
       "5y": 13.7
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -4747,7 +5021,7 @@
       "5y": 17.9
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -4969,9 +5243,9 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 5.1,
-      "3y": 12.8,
-      "5y": 13.8
+      "1y": 5.0,
+      "3y": 12.9,
+      "5y": 14.0
     },
     "rolling_consistency_3y_pct": null,
     "max_drawdown_5y_pct": -18.9,
@@ -5080,7 +5354,7 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 13.9,
+      "1y": 13.8,
       "3y": 11.7,
       "5y": 15.6
     },
@@ -5184,9 +5458,9 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 5.1,
-      "3y": 12.8,
-      "5y": 13.8
+      "1y": 5.0,
+      "3y": 12.9,
+      "5y": 14.0
     },
     "rolling_consistency_3y_pct": null,
     "max_drawdown_5y_pct": -13.2,
@@ -5281,9 +5555,9 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 5.1,
-      "3y": 12.8,
-      "5y": 13.8
+      "1y": 5.0,
+      "3y": 12.9,
+      "5y": 14.0
     },
     "rolling_consistency_3y_pct": null,
     "max_drawdown_5y_pct": -10.1,
@@ -5356,9 +5630,9 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 5.1,
-      "3y": 12.8,
-      "5y": 13.8
+      "1y": 5.0,
+      "3y": 12.9,
+      "5y": 14.0
     },
     "rolling_consistency_3y_pct": null,
     "max_drawdown_5y_pct": -14.3,
@@ -5443,9 +5717,9 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 5.1,
-      "3y": 12.8,
-      "5y": 13.8
+      "1y": 5.0,
+      "3y": 12.9,
+      "5y": 14.0
     },
     "rolling_consistency_3y_pct": null,
     "max_drawdown_5y_pct": -16.1,
@@ -5530,9 +5804,9 @@
       "5y": null
     },
     "category_avg_returns": {
-      "1y": 5.1,
-      "3y": 12.8,
-      "5y": 13.8
+      "1y": 5.0,
+      "3y": 12.9,
+      "5y": 14.0
     },
     "rolling_consistency_3y_pct": null,
     "max_drawdown_5y_pct": -10.7,
